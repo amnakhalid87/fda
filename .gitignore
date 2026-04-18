@@ -1,0 +1,22 @@
+# Environments
+venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Notebooks
+notebooks/
+
+# Models 
+models/
+
+# Data (DVC handle karega)
+/data/dataset.csv
+
+# IDEs
+.vscode/
+.idea/
+
